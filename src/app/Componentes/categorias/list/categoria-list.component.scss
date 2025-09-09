@@ -1,0 +1,27 @@
+.container-table {
+  margin: 20px;
+}
+
+.table-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.search-field {
+  width: 250px;
+}
+
+.full-width-table {
+  width: 100%;
+}
+
+mat-header-cell {
+  font-weight: bold;
+}
+
+button mat-icon {
+  vertical-align: middle;
+}

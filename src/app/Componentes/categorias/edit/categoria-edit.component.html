@@ -1,0 +1,58 @@
+
+<div class="container col-md-6">
+  <div class="card">
+    <div class="card-header">
+      <h3>Agregar Editar</h3>
+    </div>
+    <div class="card-body">
+      <form>
+        <div class="form-group mb-3">
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            class="form-control"
+            [(ngModel)]="categoria.nombre"
+            name="nombre"
+            placeholder="Nombre unico e irrepetible"
+            required
+          />
+        </div>
+
+        <div class="form-group mb-3">
+          <label for="descripcion">Descripción</label>
+          <input
+            type="text"
+            id="descripcion"
+            class="form-control"
+            [(ngModel)]="categoria.descripcion"
+            name="descripcion"
+            placeholder="descripccion brebe de tu categoria"
+            required
+          />
+        </div>
+         <div class="form-group mb-3">
+          <label for="activo">Activo</label>
+          <select
+            id="activo"
+            class="form-control"
+            [(ngModel)]="categoria.activo"
+            name="activo"
+            required
+          >
+            <option [ngValue]="true">Sí</option>
+            <option [ngValue]="false">No</option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-danger"
+          (click)="Editar()"
+        >
+          Guardar
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
